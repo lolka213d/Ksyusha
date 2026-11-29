@@ -20,7 +20,7 @@ for (const card of wishCards) {
 }
 
 const candleContainer = document.getElementById('candles');
-for (let i = 0; i < 17; i++) {
+for (let i = 0; i < 16; i++) {
   const candle = document.createElement('span');
   candle.className = 'candle';
   candle.style.setProperty('--flicker-delay', `${-i * 0.17}s`);
