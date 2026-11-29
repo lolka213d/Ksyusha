@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee6d6">
+  <meta name="description" content="Ксюше 17! День, полный тёплых слов, улыбок и маленьких чудес.">
+  <title>Ксюше 17! | День для тебя</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home"><span class="wordmark-spark">✳</span> день для ксюши</a>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false"><span class="music-icon" aria-hidden="true">♫</span><span id="musicLabel">включить музыку</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span>сегодня всё для тебя<span class="eyebrow-line"></span></div>
+        <h1 id="title">Ксюше<br><span class="seventeen">17</span><span class="years">лет</span><span class="exclamation">!</span></h1>
+        <p class="hero-text">Пусть этот год будет ярким, лёгким и совсем твоим. С днём рождения!</p>
+        <a class="pill-link" href="#letter">Открыть поздравление <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Праздничная открытка: Ксюше семнадцать лет">
+        <div class="sunburst" aria-hidden="true"></div>
+        <span class="sticker sticker-one" aria-hidden="true">для самой<br>классной ♡</span>
+        <span class="sticker sticker-two" aria-hidden="true">ура!</span>
+        <span class="sparkle sparkle-one" aria-hidden="true">✳</span><span class="sparkle sparkle-two" aria-hidden="true">✦</span>
+        <div class="art-number">17</div>
+        <div class="art-ribbon">ГЛАВНАЯ ГЕРОИНЯ ДНЯ</div>
+        <span class="art-caption">chapter seventeen <span aria-hidden="true">✷</span></span>
+      </div>
+      <div class="hero-bottom"><span>ДАТА: ТВОЙ ДЕНЬ</span><span>НАСТРОЕНИЕ: ПРАЗДНИК</span><span aria-hidden="true">✳</span></div>
+    </section>
+
+    <section class="letter-section" id="letter" aria-labelledby="letterTitle">
+      <div class="section-index"><span>01</span><span class="index-line"></span><span>СЛОВА ДЛЯ ТЕБЯ</span></div>
+      <div class="letter-layout">
+        <div class="letter-intro"><span class="eyebrow small">ОТКРОЙ, КОГДА ЗАХОЧЕТСЯ УЛЫБНУТЬСЯ</span><h2 id="letterTitle">Немного<br>тепла <em>внутрь.</em></h2><p>Можно читать медленно. Это письмо никуда не торопится.</p><button class="letter-toggle" id="letterToggle" type="button" aria-expanded="false" aria-controls="letterBody">Открыть письмо <span aria-hidden="true">＋</span></button></div>
+        <article class="letter-paper" id="letterBody" hidden>
+          <span class="paper-stamp" aria-hidden="true">ДЛЯ<br>КСЮШИ<br>♡</span>
+          <p>Ксюша, с днём рождения! Тебе сегодня 17 - красивый возраст для новых планов, ярких идей и историй, которые потом вспоминаются с улыбкой.</p>
+          <p>Желаю, чтобы рядом были люди, с которыми легко смеяться, мечтать и оставаться собой. Чтобы каждый день приносил хоть одну хорошую мелочь, а большие желания становились всё ближе.</p>
+          <p>Пусть у тебя всегда будут силы выбирать своё, смелость пробовать новое и время на то, что по-настоящему радует. Ты заслуживаешь много света, заботы и самых добрых сюрпризов.</p>
+          <p class="letter-sign">С праздником, Ксюша! <span>♡</span></p>
+        </article>
+        <div class="letter-illustration" aria-hidden="true"><div class="flower flower-a">✿</div><div class="flower flower-b">✿</div><div class="flower flower-c">✿</div><span>с любовью<br>в этот день</span></div>
+      </div>
+    </section>
+
+    <section class="wishes-section" aria-labelledby="wishesTitle">
+      <div class="section-index"><span>02</span><span class="index-line"></span><span>МАЛЕНЬКИЕ ПОЖЕЛАНИЯ</span></div>
+      <div class="wishes-heading"><div><span class="eyebrow small">СОБРАНО ДЛЯ ТЕБЯ</span><h2 id="wishesTitle">Пусть будет<br><em>вот так.</em></h2></div><p>Три важных ингредиента для хорошего года. Нажми на карточку, если хочется.</p></div>
+      <div class="wish-grid">
+        <button class="wish-card wish-peach" type="button" aria-pressed="false"><span class="wish-number">№ 01</span><span class="wish-icon" aria-hidden="true">☀</span><strong>Побольше радости</strong><span class="wish-detail">Пусть у тебя будет много поводов смеяться, встреч и моментов, которые хочется повторить.</span><span class="wish-hint">нажми на меня ↗</span></button>
+        <button class="wish-card wish-lilac" type="button" aria-pressed="false"><span class="wish-number">№ 02</span><span class="wish-icon" aria-hidden="true">♡</span><strong>Людей по душе</strong><span class="wish-detail">Пусть рядом будут те, кто поддержит, поймёт и порадуется твоим победам.</span><span class="wish-hint">нажми на меня ↗</span></button>
+        <button class="wish-card wish-green" type="button" aria-pressed="false"><span class="wish-number">№ 03</span><span class="wish-icon" aria-hidden="true">✳</span><strong>Смелых мечтаний</strong><span class="wish-detail">Пусть всё интересное, о чём ты думаешь, постепенно становится частью твоей жизни.</span><span class="wish-hint">нажми на меня ↗</span></button>
+      </div>
+    </section>
+
+    <section class="year-section" aria-labelledby="yearTitle">
+      <div class="section-index"><span>03</span><span class="index-line"></span><span>СЕМНАДЦАТЫЙ ГОД</span></div>
+      <div class="year-heading"><div><span class="eyebrow small">ВПЕРЕДИ СТОЛЬКО ИНТЕРЕСНОГО</span><h2 id="yearTitle">Список<br><em>хорошего.</em></h2></div><p>Не план на каждый день - просто идеи, из которых можно выбрать свои.</p></div>
+      <div class="year-list">
+        <div><span>01</span><p>Увидеть новое место и сохранить оттуда красивое воспоминание.</p><i>✳</i></div>
+        <div><span>02</span><p>Устроить день только для себя, любимой музыки и вкусняшек.</p><i>♡</i></div>
+        <div><span>03</span><p>Попробовать то, что давно было любопытно, даже если чуточку волнительно.</p><i>✦</i></div>
+        <div><span>04</span><p>Побольше встреч, после которых домой возвращаешься с улыбкой.</p><i>☀</i></div>
+        <div><span>05</span><p>Сделать несколько фотографий, которые однажды напомнят: «Какой хороший был год».</p><i>✿</i></div>
+      </div>
+      <p class="year-footnote">А если у тебя появится свой план - пусть он будет самым главным. <span>♡</span></p>
+    </section>
+
+    <section class="cake-section" aria-labelledby="cakeTitle">
+      <div class="cake-sticker" aria-hidden="true">17<br><span>свечей</span></div>
+      <div class="cake-copy"><span class="eyebrow small">ПОРА ЗАГАДЫВАТЬ</span><h2 id="cakeTitle">Желание<br>готово?</h2><p>Закрой глаза на секунду.<br>Теперь можно задуть свечи.</p><div class="cake-actions"><button class="cake-button" id="blowCandles" type="button">Задуть свечи <span aria-hidden="true">✷</span></button><button class="relight-button" id="relightCandles" type="button" hidden>Зажечь снова</button></div><p class="wish-result" id="wishResult" role="status" aria-live="polite"></p></div>
+      <div class="cake-drawing" aria-label="Торт с семнадцатью свечами"><div class="blow-gust" id="blowGust" aria-hidden="true"></div><div class="candles" id="candles" aria-hidden="true"></div><div class="frosting"></div><div class="cake-loaf"><span class="cake-dot dot-one"></span><span class="cake-dot dot-two"></span><span class="cake-dot dot-three"></span><span class="cake-heart">♡</span></div><div class="cake-plate"></div><span class="cake-decor decor-left" aria-hidden="true">✳</span><span class="cake-decor decor-right" aria-hidden="true">✦</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><span class="footer-symbol" aria-hidden="true">✳</span><span>сделано специально<br>для твоего дня</span><span class="footer-seventeen">17</span></div><div class="footer-bottom"><span>КСЮША, С ДНЁМ РОЖДЕНИЯ!</span><span>МУЗЫКА: ALEXANDER - HAPPY BIRTHDAY INSTRUMENTAL · CC BY 4.0</span></div><p class="music-credit"><a href="https://orangefreesounds.com/happy-birthday-instrumental/" target="_blank" rel="noopener noreferrer">ИСТОЧНИК МУЗЫКИ</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">ЛИЦЕНЗИЯ CC BY 4.0</a></p></footer>
+  <audio id="birthdayAudio" src="music.mp3" loop preload="none"></audio>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
